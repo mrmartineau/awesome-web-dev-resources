@@ -124,6 +124,7 @@ These are tools that I use often and that I find useful.
 - [Glob tester](https://globster.xyz/): tool for testing glob patterns
 - [HTML De-crapulator](https://a11y-tools.com/markup-de-crapulator/index.html)
 - [px-rem-em converter](https://px-rem-em-converter.zander.wtf/) by me
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md design systems, color/font tokens, and Tailwind v4 CSS variables from any webpage.
 
 ## 📦 Finding and vetting npm packages
 
